@@ -5,17 +5,6 @@
 
 Working multi-business SaaS prototype built for the ETP Project Synopsis. Businesses connect ECHOSENSE to their existing websites via a single JavaScript embed tag (`widget.js`), analyze customer messages using an NLP, sentiment, frustration, and configurable business-rule urgency pipeline, and review/resolve complaints inside a real-time human-in-the-loop dashboard.
 
-## Team Members
-
-| No. | Team Member | USN |
-| --- | --- | --- |
-| 1 | Swayam Talekar | `4SO25CB402` |
-| 2 | Satyam Manjrekar | `4SO25CB401` |
-| 3 | Geoffrey Antony | `4SO25CB400` |
-| 4 | Yaschita MS | `4SO24CB062` |
-| 5 | Yashaswi Shetty | `4SO24CB063` |
-| 6 | Rhea Rodrigues | `4SO22CB036` |
-
 ## What's Implemented
 
 - **7-Step End-to-End Workflow**
