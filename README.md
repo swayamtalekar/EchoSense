@@ -3,7 +3,7 @@
 **AI-Powered Customer Intelligence and Complaint Management Platform**  
 *Beyond Conversations. Understanding Customers.*
 
-Working multi-business SaaS prototype built for the ETP Project Synopsis. Businesses connect ECHOSENSE to their existing websites via a single JavaScript embed tag (`widget.js`), analyze customer messages using an NLP, sentiment, frustration, and configurable business-rule urgency pipeline, and review/resolve complaints inside a real-time human-in-the-loop dashboard.
+Working multi-business SaaS prototype built for Businesses to connect ECHOSENSE to their existing websites via a single JavaScript embed tag (`widget.js`), analyze customer messages using an NLP, sentiment, frustration, and configurable business-rule urgency pipeline, and review/resolve complaints inside a real-time human-in-the-loop dashboard.
 
 ## What's Implemented
 
